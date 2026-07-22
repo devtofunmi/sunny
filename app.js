@@ -1,5 +1,1 @@
-const toggle = document.querySelector(".toggle");
-const list = document.querySelector(".list");
-toggle.addEventListener("click",function(){
-    list.classList.toggle("show");
-});
+const toggle = document.querySelector(".toggle");const list = document.querySelector(".list");if (toggle && list) {toggle.addEventListener("click",function(){list.classList.toggle("show");});}
